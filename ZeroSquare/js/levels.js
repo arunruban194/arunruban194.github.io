@@ -1,5 +1,5 @@
 /**
- * levels.js – Level definitions for Zer0Square.
+ * levels.js – Level definitions for ZeroSquare.
  *
  * Each level specifies:
  *   cols / rows  – grid dimensions

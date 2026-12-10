@@ -480,3 +480,140 @@ body {
     padding: 14px 18px;
   }
 }
+
+/* ===== Online: race a friend ===== */
+a.btn-play-custom {
+  display: inline-block;
+  text-decoration: none;
+}
+
+.online-panel {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.online-row {
+  margin: 8px 0;
+}
+
+.join-code {
+  width: 8.5em;
+  padding: 4px 8px;
+  font-size: 1.05rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  border-radius: 4px;
+  border: 1px solid deepskyblue;
+  background: lavender;
+  color: #333;
+}
+
+.online-status {
+  min-height: 1.4em;
+  margin: 4px 12px 16px;
+  text-align: center;
+  font-size: 1rem;
+  color: #333;
+}
+
+.online-status.online-error {
+  color: #b00020;
+  font-weight: bold;
+}
+
+.online-room-card {
+  min-width: 260px;
+  margin-bottom: 16px;
+}
+
+.room-code-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin: 6px 0 8px;
+}
+
+.room-code {
+  font-size: 2rem;
+  font-weight: bold;
+  letter-spacing: 0.18em;
+  color: purple;
+  user-select: all;
+}
+
+.btn-copy {
+  padding: 6px 12px;
+  font-size: 0.9rem;
+  font-weight: bold;
+  border: 2px solid gold;
+  border-radius: 4px;
+  background: orange;
+  color: #fff;
+  cursor: pointer;
+}
+
+.players {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin: 8px 0 4px;
+  font-size: 0.95rem;
+}
+
+.btn-play-custom:disabled,
+.result-container button:disabled {
+  opacity: 0.5;
+  cursor: default;
+  transform: none;
+}
+
+.race-rival {
+  min-height: 1.3em;
+  margin-bottom: 12px;
+  font-size: 0.95rem;
+  color: #333;
+}
+
+.race-board-wrap {
+  position: relative;
+}
+
+.race-countdown {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 4rem;
+  font-weight: bold;
+  color: purple;
+  text-shadow: 2px 2px 4px gold;
+  pointer-events: none;
+}
+
+.board.board-waiting .cell {
+  cursor: default;
+}
+
+.online-toast {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #333;
+  color: #fff;
+  padding: 10px 22px;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  z-index: 1000;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s;
+}
+
+.online-toast.show {
+  opacity: 1;
+}

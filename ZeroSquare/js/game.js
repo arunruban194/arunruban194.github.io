@@ -1,5 +1,5 @@
 /**
- * game.js – Zer0Square core game engine.
+ * game.js – ZeroSquare core game engine.
  *
  * Manages UI, board rendering, timer and game state.
  * Delegates level config to Levels and move logic to Rules.
@@ -178,7 +178,7 @@ const Game = (() =>
 
         const time = document.createElement("div");
         time.classList.add("timer-result");
-        time.textContent = timerEl.textContent;
+        time.textContent = "Your time: " + timerEl.textContent;
         result.appendChild(time);
 
         const replayBtn = document.createElement("button");
@@ -483,7 +483,7 @@ const Game = (() =>
 
     function showAbout()
     {
-        showInfo("About", `Zer0Square Game — Level ${cfg.levelNum}. Created by Arun Ruban SJ.`);
+        showInfo("About", `ZeroSquare — Level ${cfg.levelNum}. Created by Arun Ruban SJ.`);
     }
 
     function showHelp()

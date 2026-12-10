@@ -1,5 +1,5 @@
 /**
- * router.js – Minimal hash-based SPA router for Zer0Square.
+ * router.js – Minimal hash-based SPA router for ZeroSquare.
  *
  * Routes:
  *   #/               → Home (level select)
